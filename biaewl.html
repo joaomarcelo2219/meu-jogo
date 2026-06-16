@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header img{
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        section{
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .cards{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card{
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 15px;
+            background: #fafafa;
+        }
+
+        .card img{
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th, td{
+            padding: 5px;
+            text-align: center;
+        }
+
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        input{
+            padding: 8px;
+            width: 250px;
+        }
+
+        button{
+            padding: 8px 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Foto">
+        <h1>Jose Marcos, Bia e Sibelly</h1>
+        <h2>Futuro Desenvolvedor Web</h2>
+    </header>
+
+    <!-- Sobre Mim -->
+    <section>
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Meu nome é Seu Nome. Tenho 16 anos, estudo na Escola
+            Exemplo e curso Informática. Meu objetivo profissional
+            é ingressar na área de tecnologia e desenvolver soluções
+            que facilitem a vida das pessoas.
+        </p>
+
+        <ul>
+            <li>Idade: 17 anos</li>
+            <li>Escola: Iema</li>
+            <li>Curso: Informática</li>
+            <li>Objetivo: Trabalhar na área de Tecnologia</li>
+        </ul>
+    </section>
+
+    <!-- Habilidades -->
+    <section>
+        <h2>Habilidades</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Trabalho em Equipe</li>
+            <li>Comunicação</li>
+        </ul>
+    </section>
+
+    <!-- Projetos -->
+    <section>
+        <h2>Projetos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://via.placeholder.com/250" alt="Projeto">
+                <h3>Site Escolar</h3>
+
+                <p>Projeto para divulgação de informações de uma escola.</p>
+
+                <ul>
+                    <li>Notas</li>
+                    <li>Calendário</li>
+                    <li>Eventos</li>
+                </ul>
+
+                <table>
+                    <tr>
+                        <th>Página</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Home</td>
+                        <td>Pronta</td>
+                    </tr>
+                </table>
+
+                <form>
+                    <input type="text" placeholder="Nome">
+                </form>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/250" alt="Projeto">
+                <h3>Loja Virtual</h3>
+
+                <p>Projeto de vendas online de produtos.</p>
+
+                <ul>
+                    <li>Catálogo</li>
+                    <li>Carrinho</li>
+                    <li>Pagamento</li>
+                </ul>
+
+                <table>
+                    <tr>
+                        <th>Função</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Compras</td>
+                        <td>Pronta</td>
+                    </tr>
+                </table>
+
+                <form>
+                    <input type="text" placeholder="Produto">
+                </form>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/250" alt="Projeto">
+                <h3>Sistema de Biblioteca</h3>
+
+                <p>Controle de livros e empréstimos.</p>
+
+                <ul>
+                    <li>Cadastro</li>
+                    <li>Consulta</li>
+                    <li>Empréstimos</li>
+                </ul>
+
+                <table>
+                    <tr>
+                        <th>Função</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Livros</td>
+                        <td>Pronta</td>
+                    </tr>
+                </table>
+
+                <form>
+                    <input type="text" placeholder="Livro">
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section>
+        <h2>Contato</h2>
+
+        <form>
+            <label>E-mail:</label><br>
+            <input type="email" placeholder="Digite seu e-mail">
+            <br>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Paco do Lumiar - MA | 2026</p>
+        <p>Instagram | Facebook | LinkedIn</p>
+    </footer>
+
+</body>
+</html>
